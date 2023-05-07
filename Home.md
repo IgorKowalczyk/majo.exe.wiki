@@ -76,8 +76,3 @@ When submitting a pull request:
 
 This project is licensed under the MIT. See the [LICENSE](https://github.com/igorkowalczyk/majo.exe/blob/master/license.md) file for details
 
-<details>
- <summary>The cake is a lie 🍰</summary>
- 
- <a href="https://igorkowalczyk.dev"><img src="https://komarev.com/ghpvc/?username=majobot&style=flat-square&color=333333&label=Repo+views" alt="Github repository views"></a>
-</details>
