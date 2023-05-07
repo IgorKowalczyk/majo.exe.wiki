@@ -26,8 +26,8 @@ Go to [this link](https://discord.com/oauth2/authorize/?permissions=4294967287&s
 We are hosting Majo.exe on our own servers. Majo.exe _will be_ online 24/7. [Invite Majo here!](https://beta.majoexe.xyz/invite)<br>
 However, if you want to host Majo.exe yourself see links below.
 
-- **[🤖 Bot setup tutorial](/apps/bot/README.md)**
-- **[🔩 Dashboard setup tutorial](/apps/dashboard/README.md)**
+- **[🤖 Bot setup tutorial](https://github.com/IgorKowalczyk/majo.exe/wiki/Bot)**
+- **[🔩 Dashboard setup tutorial](https://github.com/IgorKowalczyk/majo.exe/wiki/Dashboard)**
 
 ## 🗜️ Requirements
 
