@@ -1,1 +1,1 @@
-[✨ Invite Majo.exe](https://beta.majoexe.xyz)
+[**✨ Invite Majo.exe**](https://beta.majoexe.xyz)
