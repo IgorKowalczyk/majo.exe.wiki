@@ -1,0 +1,1 @@
+[✨ Invite Majo.exe](https://beta.majoexe.xyz)
