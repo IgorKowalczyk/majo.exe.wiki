@@ -1,12 +1,3 @@
-<h3 align="center">You're currently on the <code>rebuild</code> branch. The code you find here may not work or contain a lot of bugs. Do not use it in production!</h3>
-<h3 align="center">Planned release date: Q3/Q4 2023</h3>
-
-<h3 align="center">⚠️ <a href="https://github.com/IgorKowalczyk/majo.exe/tree/master"/>Go to stable branch ⚠️</h3>
-
----
-
-<br/>
-
 ![Header](https://user-images.githubusercontent.com/49127376/208478832-74eee443-c0fb-4691-beb6-adee42d063e3.png)
 
 <p align="center">
